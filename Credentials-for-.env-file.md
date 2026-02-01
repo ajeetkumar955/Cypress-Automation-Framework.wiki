@@ -1,4 +1,4 @@
-{
+* {
 *   "baseUrl": "https://www.saucedemo.com/",
 *   "standard": "standard_user",
 *   "lockedOut": "locked_out_user",
@@ -8,4 +8,4 @@
 *   "visual": "visual_user",
 *   "invalid": "invalid_user",
 *   "password": "secret_sauce"
-}
+* }
